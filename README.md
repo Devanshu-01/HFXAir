@@ -19,6 +19,7 @@ cd existing_repo
 git remote add origin https://git.cs.dal.ca/courses/2025-Fall/csci-5308/group01.git
 
 git branch -M main
+
 git push -uf origin main
 ```
 
