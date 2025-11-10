@@ -102,8 +102,7 @@ export default function LoginScreen({ onLogin }: LoginScreenProps) {
 
       <TouchableOpacity
         style={[styles.button, loading && styles.buttonDisabled]}
-        // onPress={handleLogin}
-        onPress={() => onLogin('DEMO123', 'AC450', {})}
+        onPress={handleLogin}
         disabled={loading}
       >
         {loading ? (
