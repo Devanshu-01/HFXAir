@@ -15,7 +15,11 @@
   --ndk-version \
   27 \
   --output \
+<<<<<<< HEAD
   /var/folders/z9/j_vs5gs90ms3g2yx15bp7jcr0000kr/T/agp-prefab-staging8790444995619763731/staged-cli-output \
+=======
+  /var/folders/z9/j_vs5gs90ms3g2yx15bp7jcr0000kr/T/agp-prefab-staging9343288179177268488/staged-cli-output \
+>>>>>>> 59580f2e (Refactored Project files.)
   /Users/lib-user/.gradle/caches/9.0.0/transforms/7461f2d19e7f6de40d7f58d026a52b85/transformed/react-android-0.82.1-debug/prefab \
   /Users/lib-user/.gradle/caches/9.0.0/transforms/49151956c4ff43b077391c1ef3566f51/transformed/hermes-android-0.82.1-debug/prefab \
   /Users/lib-user/.gradle/caches/9.0.0/transforms/65b450ef598dce09a7a393e5d7e99f2c/transformed/fbjni-0.7.0/prefab
