@@ -2286,7 +2286,7 @@
     <string description="displays the progress status for tasks that take a long time" name="progressbar_description">Progress Bar</string>
     <string name="project_id" translatable="false">frontend-f60f3</string>
     <string description="a group of radio buttons" name="radiogroup_description">Radio Group</string>
-    <string name="react_native_dev_server_ip" translatable="false">129.173.242.89</string>
+    <string name="react_native_dev_server_ip" translatable="false">129.173.242.38</string>
     <string description="an interactive element inside a tablist" name="rn_tab_description">Tab</string>
     <string description="controls the scrolling of content within a viewing area" name="scrollbar_description">Scroll Bar</string>
     <string name="search_menu_title">Search</string>

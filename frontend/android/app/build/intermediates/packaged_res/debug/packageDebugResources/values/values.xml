@@ -8,7 +8,7 @@
     <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBKaWZgvsCIrg1w8dQTCgnsfNjUh4tstrU</string>
     <string name="google_storage_bucket" translatable="false">frontend-f60f3.firebasestorage.app</string>
     <string name="project_id" translatable="false">frontend-f60f3</string>
-    <string name="react_native_dev_server_ip" translatable="false">129.173.242.89</string>
+    <string name="react_native_dev_server_ip" translatable="false">129.173.242.38</string>
     <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
         
         <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
