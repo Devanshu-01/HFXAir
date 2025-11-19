@@ -1,0 +1,6 @@
+/Users/lib-user/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /Users/lib-user/Desktop/Repository/group01/frontend/android/app/.cxx/Debug/4b5r4247/armeabi-v7a \
+  appmodules \
+  react_codegen_rnscreens \
+  react_codegen_safeareacontext
