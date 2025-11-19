@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.frontend.app-mergeDebugResources-50:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/Users/lib-user/.gradle/caches/9.0.0/transforms/84dafb40268f1dce2799c1ef690a1f0f/transformed/appcompat-1.7.0/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+ninja: Entering directory `/Users/lib-user/Desktop/Repository/group01/frontend/android/app/.cxx/Debug/4b5r4247/x86_64'
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
