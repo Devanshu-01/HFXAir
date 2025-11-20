@@ -1,12 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-#Thu Nov 13 18:29:23 AST 2025
-=======
-#Thu Nov 13 14:20:39 AST 2025
->>>>>>> 59580f2e (Refactored Project files.)
-=======
-#Thu Nov 13 18:29:23 AST 2025
->>>>>>> ab3da5d7 (- Fixed build issue(dhrumil))
+#Thu Nov 20 04:10:11 AST 2025
 path.4=15/classes.dex
 path.3=14/classes.dex
 path.2=10/classes.dex
